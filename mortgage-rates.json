@@ -1,9 +1,9 @@
 {
-  "thirtyYear": 7.23,
-  "thirtyYearDate": "2026-12-10",
-  "fifteenYear": 6.51,
-  "fifteenYearDate": "2026-12-10",
-  "updated": "2026-12-10",
+  "thirtyYear": 7.15,
+  "thirtyYearDate": "2026-12-17",
+  "fifteenYear": 6.55,
+  "fifteenYearDate": "2026-12-17",
+  "updated": "2026-12-17",
   "source": "Freddie Mac Primary Mortgage Market Survey (PMMS), via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/MORTGAGE30US"
 }
